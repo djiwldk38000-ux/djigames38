@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Djigames38</title>
+</head>
+<body>
+  <h1>Mon site est en ligne</h1>
+</body>
+</html>
